@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Rounded MT Bold', sans-serif;
+}
+
+body {
+    background-color: #eef1f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.score-board {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 1.8rem;
+    color: #2e7d32; /* Grass Green text */
+    background: rgba(255, 255, 255, 0.85);
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 2px solid #2e7d32;
+}
+
+canvas {
+    background-color: #87CEEB; /* Sky Blue (Mario Sky) */
+    display: block;
+}
+
+#gameOverScreen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+#gameOverScreen h1 {
+    font-size: 3.5rem;
+    color: #ff3333;
+    margin-bottom: 10px;
+}
+
+#jumpAgainBtn {
+    background-color: #4caf50;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#jumpAgainBtn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none !important;
+}
